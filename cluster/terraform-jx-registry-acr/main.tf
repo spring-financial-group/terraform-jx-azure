@@ -3,7 +3,7 @@
 //
 // ----------------------------------------------------------------------------
 terraform {
-  required_version = ">= 1.3.2"
+  required_version = "= 1.13.3"
 }
 
 resource "azurerm_resource_group" "acr" {
