@@ -14,7 +14,7 @@ terraform {
     }
     helm = {
       source  = "hashicorp/helm"
-      version = "<3.0.0"
+      version = "=3.3.0"
     }
     random = {
       source  = "hashicorp/random"
@@ -45,7 +45,7 @@ provider "kubernetes" {
 }
 
 provider "helm" {
-  kubernetes {
+  kubernetes = {
     host = module.cluster.cluster_endpoint
     cluster_ca_certificate = base64decode(
       module.cluster.ca_certificate,
